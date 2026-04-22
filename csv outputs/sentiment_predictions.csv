@@ -1,0 +1,21 @@
+sentence,true,predicted
+I love this product,POSITIVE,POSITIVE
+This is terrible,NEGATIVE,NEGATIVE
+Amazing experience,POSITIVE,POSITIVE
+Worst service ever,NEGATIVE,NEGATIVE
+I am very happy,POSITIVE,POSITIVE
+I hate this,NEGATIVE,NEGATIVE
+Best purchase I've made,POSITIVE,POSITIVE
+Not worth the money,NEGATIVE,NEGATIVE
+Absolutely fantastic,POSITIVE,POSITIVE
+Very disappointing,NEGATIVE,NEGATIVE
+I enjoyed it a lot,POSITIVE,POSITIVE
+It was okay,POSITIVE,POSITIVE
+Could be better,NEGATIVE,NEGATIVE
+Highly recommended,POSITIVE,POSITIVE
+Do not buy this,NEGATIVE,NEGATIVE
+Superb quality,POSITIVE,POSITIVE
+Bad experience,NEGATIVE,NEGATIVE
+Loved it,POSITIVE,POSITIVE
+Awful,NEGATIVE,NEGATIVE
+Pretty good,POSITIVE,POSITIVE
